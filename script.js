@@ -1,5 +1,5 @@
 function searchFood() {
-    let foodname= document.getElementById("searchInput").value;
+    let foodName= document.getElementById("searchInput").value;
     fetch(`https://www.themealdb.com/api/json/v1/1/search.php?s=${foodName}`)
     .then(response => response.json())
     .then(data => {
